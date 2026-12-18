@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="350" viewBox="0 0 920 350" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Moving the counter changes who gets the updates · Relaxed system-scope atomics   /   32 CPU cores and 64 GPU SMs   /   Share of operations</title>
+<rect x="0" y="0" width="920" height="350" rx="16" fill="#f1f5fa"/>
+<text x="30" y="40" font-size="25" font-weight="700" text-anchor="start" fill="#15273e">Moving the counter changes who gets the updates</text>
+<text x="30" y="70" font-size="18" font-weight="400" text-anchor="start" fill="#455d74">Relaxed system-scope atomics   /   32 CPU cores and 64 GPU SMs   /   Share of operations</text>
+<text x="30" y="130" font-size="18" font-weight="700" text-anchor="start" fill="#15273e">GPU 0  /  local</text>
+<rect x="196" y="109" width="180.2" height="31" rx="0" fill="#264972"/>
+<rect x="376.2" y="109" width="349.8" height="31" rx="0" fill="#ac354a"/>
+<text x="208" y="131" font-size="17" font-weight="700" text-anchor="start" fill="#f7fbff">CPU 34.0%</text>
+<text x="714" y="131" font-size="17" font-weight="700" text-anchor="end" fill="#f7fbff">GPU 66.0%</text>
+<text x="891" y="131" font-size="17" font-weight="700" text-anchor="end" fill="#15273e">122.9 Mops/s</text>
+<text x="30" y="188" font-size="18" font-weight="700" text-anchor="start" fill="#15273e">GPU 0  /  remote</text>
+<rect x="196" y="167" width="349.27" height="31" rx="0" fill="#264972"/>
+<rect x="545.27" y="167" width="180.73" height="31" rx="0" fill="#ac354a"/>
+<text x="208" y="189" font-size="17" font-weight="700" text-anchor="start" fill="#f7fbff">CPU 65.9%</text>
+<text x="714" y="189" font-size="17" font-weight="700" text-anchor="end" fill="#f7fbff">GPU 34.1%</text>
+<text x="891" y="189" font-size="17" font-weight="700" text-anchor="end" fill="#15273e">124.9 Mops/s</text>
+<text x="30" y="246" font-size="18" font-weight="700" text-anchor="start" fill="#15273e">GPU 2  /  local</text>
+<rect x="196" y="225" width="208.29" height="31" rx="0" fill="#264972"/>
+<rect x="404.28999999999996" y="225" width="321.71" height="31" rx="0" fill="#ac354a"/>
+<text x="208" y="247" font-size="17" font-weight="700" text-anchor="start" fill="#f7fbff">CPU 39.3%</text>
+<text x="714" y="247" font-size="17" font-weight="700" text-anchor="end" fill="#f7fbff">GPU 60.7%</text>
+<text x="891" y="247" font-size="17" font-weight="700" text-anchor="end" fill="#15273e">133.2 Mops/s</text>
+<text x="30" y="304" font-size="18" font-weight="700" text-anchor="start" fill="#15273e">GPU 2  /  remote</text>
+<rect x="196" y="283" width="357.22" height="31" rx="0" fill="#264972"/>
+<rect x="553.22" y="283" width="172.78" height="31" rx="0" fill="#ac354a"/>
+<text x="208" y="305" font-size="17" font-weight="700" text-anchor="start" fill="#f7fbff">CPU 67.4%</text>
+<text x="714" y="305" font-size="17" font-weight="700" text-anchor="end" fill="#f7fbff">GPU 32.6%</text>
+<text x="891" y="305" font-size="17" font-weight="700" text-anchor="end" fill="#15273e">129.9 Mops/s</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="476" viewBox="0 0 920 476" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Alignment helps at both memory locations · Sharded bucket throughput   /   Million operations per second   /   Medians of five repeats</title>
+<rect x="0" y="0" width="920" height="476" rx="16" fill="#f1f5fa"/>
+<text x="30" y="40" font-size="25" font-weight="700" text-anchor="start" fill="#15273e">Alignment helps at both memory locations</text>
+<text x="30" y="70" font-size="18" font-weight="400" text-anchor="start" fill="#455d74">Sharded bucket throughput   /   Million operations per second   /   Medians of five repeats</text>
+<rect x="32" y="93" width="22" height="10" rx="3" fill="#677f9e"/>
+<text x="64" y="105" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">64 B alignment</text>
+<rect x="425" y="93" width="22" height="10" rx="3" fill="#b3384b"/>
+<text x="457" y="105" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">128 B alignment</text>
+<text x="30" y="151" font-size="18" font-weight="700" text-anchor="start" fill="#15273e">Local  /  8 buckets</text>
+<rect x="214" y="130" width="60.279" height="13" rx="2" fill="#677f9e"/>
+<text x="284.279" y="143" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">745.5</text>
+<rect x="214" y="151" width="158.173" height="13" rx="2" fill="#b3384b"/>
+<text x="382.173" y="164" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">1,956.2</text>
+<text x="30" y="206" font-size="18" font-weight="700" text-anchor="start" fill="#15273e">Local  /  16 buckets</text>
+<rect x="214" y="185" width="94.2794" height="13" rx="2" fill="#677f9e"/>
+<text x="318.279" y="198" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">1,166.0</text>
+<rect x="214" y="206" width="318.569" height="13" rx="2" fill="#b3384b"/>
+<text x="542.569" y="219" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">3,939.9</text>
+<text x="30" y="261" font-size="18" font-weight="700" text-anchor="start" fill="#15273e">Local  /  32 buckets</text>
+<rect x="214" y="240" width="166.55" height="13" rx="2" fill="#677f9e"/>
+<text x="390.55" y="253" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">2,059.8</text>
+<rect x="214" y="261" width="548.114" height="13" rx="2" fill="#b3384b"/>
+<text x="772.114" y="274" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">6,778.8</text>
+<text x="30" y="316" font-size="18" font-weight="700" text-anchor="start" fill="#15273e">Remote  /  8 buckets</text>
+<rect x="214" y="295" width="68.7852" height="13" rx="2" fill="#677f9e"/>
+<text x="292.785" y="308" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">850.7</text>
+<rect x="214" y="316" width="159.127" height="13" rx="2" fill="#b3384b"/>
+<text x="383.127" y="329" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">1,968.0</text>
+<text x="30" y="371" font-size="18" font-weight="700" text-anchor="start" fill="#15273e">Remote  /  16 buckets</text>
+<rect x="214" y="350" width="131.813" height="13" rx="2" fill="#677f9e"/>
+<text x="355.813" y="363" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">1,630.2</text>
+<rect x="214" y="371" width="318.472" height="13" rx="2" fill="#b3384b"/>
+<text x="542.472" y="384" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">3,938.7</text>
+<text x="30" y="426" font-size="18" font-weight="700" text-anchor="start" fill="#15273e">Remote  /  32 buckets</text>
+<rect x="214" y="405" width="211.66" height="13" rx="2" fill="#677f9e"/>
+<text x="435.66" y="418" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">2,617.7</text>
+<rect x="214" y="426" width="542.277" height="13" rx="2" fill="#b3384b"/>
+<text x="766.277" y="439" font-size="17" font-weight="700" text-anchor="start" fill="#15273e">6,706.6</text>
+</svg>
